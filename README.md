@@ -85,7 +85,16 @@ See the [video generation guide](https://muapi.ai/docs/video-generation) for the
 
 ## Relaxed-moderation tier
 
-Every mode also has a `-spicy-` route, for example `seedance-2.6-flash-intl-spicy-text-to-video`, with relaxed content moderation for mature creative work. It takes the same parameters, is priced 15% above the list price ($0.184/s at 720p and $0.368/s at 1080p without reference video) and carries no discount. Provider terms apply.
+The Spicy tier covers the same six modes with relaxed content moderation for mature creative work. Routes are `POST https://api.muapi.ai/api/v1/<endpoint>`:
+
+- `seedance-2.6-flash-spicy-text-to-video`
+- `seedance-2.6-flash-spicy-image-to-video`
+- `seedance-2.6-flash-spicy-first-last-frame`
+- `seedance-2.6-flash-spicy-reference-to-video`
+- `seedance-2.6-flash-spicy-video-edit`
+- `seedance-2.6-flash-spicy-video-extend`
+
+They take the same parameters as the `seedance-2.6-flash-intl-*` routes and are priced 15% above list with no discount: $0.184/s at 720p and $0.368/s at 1080p without reference video, and $0.10925/s at 720p and $0.2185/s at 1080p with reference or source video. Provider terms apply.
 
 ## FAQ
 
